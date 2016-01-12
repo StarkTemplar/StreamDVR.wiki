@@ -17,7 +17,7 @@ handbrake (if you want to transcode the resulting video file) - [https://handbra
 
 livestreamer - [http://docs.livestreamer.io/](http://docs.livestreamer.io/)
 
-handbrake (if you want to transcode the resulting video file) - [https://handbrake.fr/](https://handbrake.fr/)
+handbrake - [https://handbrake.fr/](https://handbrake.fr/)
 
 Task Scheduler - [https://taskscheduler.codeplex.com/](https://taskscheduler.codeplex.com/)
 
