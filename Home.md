@@ -5,17 +5,25 @@ StreamDVR is something I wrote because I was tired of missing the GSL, SSL, and 
 **Prereqs**
 Windows 7, 8, or 10
 .NET Framework 4.5 - [https://www.microsoft.com/en-us/download/details.aspx?id=30653](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
+
 livestreamer - [http://docs.livestreamer.io/](http://docs.livestreamer.io/)
+
 handbrake (if you want to transcode the resulting video file) - [https://handbrake.fr/](https://handbrake.fr/)
+
 
 **Credits**
 livestreamer - [http://docs.livestreamer.io/](http://docs.livestreamer.io/)
+
 handbrake (if you want to transcode the resulting video file) - [https://handbrake.fr/](https://handbrake.fr/)
+
 Task Scheduler - [https://taskscheduler.codeplex.com/](https://taskscheduler.codeplex.com/)
+
 Danny Beckett - [http://stackoverflow.com/questions/217902/reading-writing-an-ini-file](http://stackoverflow.com/questions/217902/reading-writing-an-ini-file)
+
 
 **Donations**
 [https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&SESSION=vEoObdC62gY54y0bRxGgklL2dPjoOQwRrtKyce8JjbCnHcSvA8PXDnRBrlO&dispatch=5885d80a13c0db1f8e263663d3faee8d64ad11bbf4d2a5a1a0d303a50933f9b2](https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&SESSION=vEoObdC62gY54y0bRxGgklL2dPjoOQwRrtKyce8JjbCnHcSvA8PXDnRBrlO&dispatch=5885d80a13c0db1f8e263663d3faee8d64ad11bbf4d2a5a1a0d303a50933f9b2)
+
 
 **License**
 This program is free software: you can redistribute it and/or modify
