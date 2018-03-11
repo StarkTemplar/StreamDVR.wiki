@@ -1,6 +1,6 @@
 Tired of missing your favorite streams? Try StreamDVR
 
-StreamDVR is something I wrote because I was tired of missing the GSL, SSL, and Proleague matches. Since I live in the US, these matches usually air during the early morning and are not convenient to watch. In a nutshell, StreamDVR provides a convenient way to schedule a stream to record using livestreamer. Optionally, this stream can be viewed simultaneously using your favorite video player and afterwards transcoded to a more convenient format using handbrake.
+StreamDVR is something I wrote because I was tired of missing the GSL or ASL matches. Since I live in the US, these matches usually air during the early morning and are not convenient to watch. In a nutshell, StreamDVR provides a convenient way to schedule a stream to record using Streamlink. Optionally, this stream can be viewed simultaneously using your favorite video player and afterwards transcoded to a more convenient format using handbrake.
 
 **Prereqs**
 
@@ -8,14 +8,14 @@ Windows 7, 8, or 10
 
 .NET Framework 4.5 - [https://www.microsoft.com/en-us/download/details.aspx?id=30653](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
 
-livestreamer - [http://docs.livestreamer.io/](http://docs.livestreamer.io/)
+Streamlink - [https://streamlink.github.io/cli.html](https://streamlink.github.io/cli.html)
 
 handbrake (if you want to transcode the resulting video file) - [https://handbrake.fr/](https://handbrake.fr/)
 
 
 **Credits**
 
-livestreamer - [http://docs.livestreamer.io/](http://docs.livestreamer.io/)
+Streamlink - [https://streamlink.github.io/cli.html](https://streamlink.github.io/cli.html)
 
 handbrake - [https://handbrake.fr/](https://handbrake.fr/)
 
